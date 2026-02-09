@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UltraKillcito: Arena</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="hud">
+      <div class="hud__title">UltraKillcito: Arena</div>
+      <div class="hud__stats">
+        <span>Salud: <strong id="health">100</strong></span>
+        <span>Munición: <strong id="ammo">24</strong></span>
+        <span>Combo: <strong id="combo">x1</strong></span>
+        <span>Puntuación: <strong id="score">0</strong></span>
+      </div>
+      <div class="hud__tips">
+        WASD para moverte · Mouse para apuntar · Click para disparar · R para recargar · Shift para dash
+      </div>
+    </div>
+    <canvas id="game" width="960" height="540"></canvas>
+    <div class="overlay" id="overlay">
+      <div class="overlay__card">
+        <h1>UltraKillcito: Arena</h1>
+        <p>
+          Supervivencia estilo shooter frenético. Consigue combos eliminando enemigos rápido.
+          Si te golpean, el combo se reinicia.
+        </p>
+        <button id="start">Jugar</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
